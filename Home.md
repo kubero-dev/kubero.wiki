@@ -14,7 +14,7 @@ The Pipeline does not build a container image. It only pulls your code and runs 
 
 ## Integrations/Buildpacks
 
-You can run everything that runs in a container. Kubero uses default images to build and run your app. But you can build your own if required. And create your own set deployment packs. 
+You can run everything that runs in a container. Kubero uses default images to build and run your app. But you can build your own builder if required. And create your custom deployment packs. 
 
 ## Addons/Plugins
 Addons are deployed with Kubernetes Operators which are configurable over the UI.
