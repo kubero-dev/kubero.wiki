@@ -24,3 +24,7 @@ These are the currently available add-ons:
  - Redis cluster
  - MongoDB
  - Postgres
+
+## Articles and Tutorials
+ - [Comparing selfhosted Heroku alternatives](https://dev.to/shoksuno/comparing-selfhosted-heroku-alternatives-249p)
+ - [Replace Heroku with Kubero on Kubernetes (part 1)](https://dev.to/shoksuno/replace-heroku-with-kubero-on-kubernetes-2aoj)
