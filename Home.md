@@ -1,3 +1,7 @@
+
+DEPRECATED: Pleas use https://docs.kubero.dev
+
+
 <img src="https://raw.githubusercontent.com/kubero-dev/kubero/main/docs/logo/kubero-logo-horizontal.png">
 
 <br>
